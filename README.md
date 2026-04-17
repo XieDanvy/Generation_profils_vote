@@ -66,5 +66,4 @@ pytest Exercice_2_test.py -v
 ## Auteurs
 
 - Danvy XIE
-- Akash NADARAJAH
 
